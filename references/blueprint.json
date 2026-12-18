@@ -1,0 +1,359 @@
+{
+  "mode": "public",
+  "coverage": "full",
+  "asof": "",
+  "brand": "",
+  "category": "",
+  "report_type": "品牌商业分析报告",
+  "scope": "",
+  "intro": "",
+  "question": "",
+  "snapshot": [
+    [
+      "创立时间",
+      ""
+    ],
+    [
+      "所在市场",
+      ""
+    ],
+    [
+      "主要产品",
+      ""
+    ],
+    [
+      "代表价格",
+      ""
+    ]
+  ],
+  "summary_title": "核心判断",
+  "brief": [
+    [
+      "增长来源",
+      "",
+      7
+    ],
+    [
+      "竞争位置",
+      "",
+      6
+    ],
+    [
+      "优先问题",
+      "",
+      8
+    ]
+  ],
+  "sections": [
+    [
+      "品牌画像",
+      "这家公司如何做生意？",
+      [
+        {
+          "study": "identity",
+          "head": "主体与转折点",
+          "body": []
+        },
+        {
+          "study": "model",
+          "head": "商业模式画布",
+          "body": [
+            {
+              "model": [
+                [
+                  "客户",
+                  ""
+                ],
+                [
+                  "价值",
+                  ""
+                ],
+                [
+                  "渠道",
+                  ""
+                ],
+                [
+                  "关系",
+                  ""
+                ],
+                [
+                  "收入",
+                  ""
+                ],
+                [
+                  "活动",
+                  ""
+                ],
+                [
+                  "资源",
+                  ""
+                ],
+                [
+                  "伙伴",
+                  ""
+                ],
+                [
+                  "成本",
+                  ""
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "evidence": [
+            "分析推断",
+            ""
+          ]
+        }
+      ]
+    ],
+    [
+      "宏观环境",
+      "哪些外部变化会改变需求和成本？",
+      [
+        {
+          "study": "policy",
+          "head": "政策与准入",
+          "body": []
+        },
+        {
+          "study": "economy",
+          "head": "支出和成本",
+          "body": []
+        },
+        {
+          "study": "society",
+          "head": "生活习惯与需求",
+          "body": []
+        },
+        {
+          "study": "technology",
+          "head": "技术路线",
+          "body": []
+        },
+        {
+          "evidence": [
+            "分析推断",
+            ""
+          ]
+        }
+      ]
+    ],
+    [
+      "行业与市场",
+      "这门生意还有多大空间？",
+      [
+        {
+          "study": "demand",
+          "head": "需求变化",
+          "body": []
+        },
+        {
+          "study": "market",
+          "head": "市场空间与集中度",
+          "body": []
+        },
+        {
+          "study": "value_chain",
+          "head": "产业链与行业阶段",
+          "body": []
+        },
+        {
+          "study": "forces",
+          "head": "五种竞争压力",
+          "body": []
+        },
+        {
+          "evidence": [
+            "分析推断",
+            ""
+          ]
+        }
+      ]
+    ],
+    [
+      "品牌与产品",
+      "顾客为什么愿意多付钱？",
+      [
+        {
+          "study": "position",
+          "head": "定位与承诺",
+          "body": []
+        },
+        {
+          "study": "portfolio",
+          "head": "产品线分工",
+          "body": []
+        },
+        {
+          "study": "pricing",
+          "head": "定价和升级差价",
+          "body": []
+        },
+        {
+          "study": "channels",
+          "head": "渠道分工",
+          "body": []
+        },
+        {
+          "study": "promotion",
+          "head": "营销与转化",
+          "body": []
+        },
+        {
+          "evidence": [
+            "分析推断",
+            ""
+          ]
+        }
+      ]
+    ],
+    [
+      "买家与口碑",
+      "谁在买，为什么换，在哪里放弃？",
+      [
+        {
+          "study": "buyers",
+          "head": "购买动机",
+          "body": []
+        },
+        {
+          "study": "friction",
+          "head": "口碑与痛点",
+          "body": []
+        },
+        {
+          "study": "journey",
+          "head": "从发现到推荐",
+          "body": []
+        },
+        {
+          "evidence": [
+            "分析推断",
+            ""
+          ]
+        }
+      ]
+    ],
+    [
+      "竞争格局",
+      "哪些对手最容易抢走客户？",
+      [
+        {
+          "study": "alternatives",
+          "head": "顾客的选择",
+          "body": []
+        },
+        {
+          "study": "rivals",
+          "head": "主要对手",
+          "body": []
+        },
+        {
+          "study": "comparison",
+          "head": "竞争位置",
+          "body": []
+        },
+        {
+          "evidence": [
+            "分析推断",
+            ""
+          ]
+        }
+      ]
+    ],
+    [
+      "财务与增长",
+      "哪些增长有证据支持？",
+      [
+        {
+          "study": "disclosures",
+          "head": "财务披露",
+          "body": []
+        },
+        {
+          "study": "drivers",
+          "head": "增长来源与阶段",
+          "body": []
+        },
+        {
+          "study": "economics",
+          "head": "一笔交易的经济性",
+          "body": []
+        },
+        {
+          "study": "loop",
+          "head": "持续增长的条件",
+          "body": []
+        },
+        {
+          "evidence": [
+            "分析推断",
+            ""
+          ]
+        }
+      ]
+    ],
+    [
+      "综合诊断",
+      "管理层最该先解决什么？",
+      [
+        {
+          "study": "swot",
+          "head": "优势与风险",
+          "body": [
+            {
+              "swot": [
+                [
+                  "内部优势",
+                  ""
+                ],
+                [
+                  "内部短板",
+                  ""
+                ],
+                [
+                  "外部机会",
+                  ""
+                ],
+                [
+                  "外部威胁",
+                  ""
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "study": "choices",
+          "head": "四种应对选择",
+          "body": []
+        },
+        {
+          "study": "priority",
+          "head": "行动优先级",
+          "body": []
+        },
+        {
+          "study": "health",
+          "head": "商业模式健康度",
+          "body": []
+        },
+        {
+          "study": "risk",
+          "head": "风险预警",
+          "body": []
+        },
+        {
+          "evidence": [
+            "分析推断",
+            ""
+          ]
+        }
+      ]
+    ]
+  ],
+  "boundary": "",
+  "sources": {}
+}
