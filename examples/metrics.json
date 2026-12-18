@@ -1,0 +1,81 @@
+{
+  "totals": {
+    "shipped": "616",
+    "returned": "42",
+    "net_sales": "14210.00",
+    "goods_cost": "7133.00",
+    "variable_cost": "3052.00",
+    "gross": "7077.00",
+    "contribution": "4025.00",
+    "return_pct": "6.8"
+  },
+  "mode": "synthetic",
+  "scope": {
+    "market": "UK",
+    "channel": "直营",
+    "currency": "GBP",
+    "start": "2026-10-01",
+    "end": "2026-10-28"
+  },
+  "days": 28,
+  "rows": [
+    {
+      "daily": "10.00",
+      "shortfall": "0.00",
+      "sku": "单层盒",
+      "shipped": "280",
+      "returned": "28",
+      "return_pct": "10.0",
+      "net_sales": "5040.00",
+      "goods_cost": "2870.00",
+      "variable_cost": "1400.00",
+      "gross": "2170.00",
+      "contribution": "770.00",
+      "per_shipped": "2.75",
+      "available": "240",
+      "cover_days": "24.0",
+      "lead_days": "14",
+      "supply": "覆盖长于交期",
+      "missing": []
+    },
+    {
+      "daily": "7.00",
+      "shortfall": "70.00",
+      "sku": "分格盒",
+      "shipped": "196",
+      "returned": "7",
+      "return_pct": "3.6",
+      "net_sales": "4914.00",
+      "goods_cost": "2268.00",
+      "variable_cost": "882.00",
+      "gross": "2646.00",
+      "contribution": "1764.00",
+      "per_shipped": "9.00",
+      "available": "56",
+      "cover_days": "8.0",
+      "lead_days": "18",
+      "supply": "覆盖短于交期",
+      "missing": []
+    },
+    {
+      "daily": "5.00",
+      "shortfall": "0.00",
+      "sku": "双层盒",
+      "shipped": "140",
+      "returned": "7",
+      "return_pct": "5.0",
+      "net_sales": "4256.00",
+      "goods_cost": "1995.00",
+      "variable_cost": "770.00",
+      "gross": "2261.00",
+      "contribution": "1491.00",
+      "per_shipped": "10.65",
+      "available": "200",
+      "cover_days": "40.0",
+      "lead_days": "14",
+      "supply": "覆盖长于交期",
+      "missing": []
+    }
+  ],
+  "checks": "只检查输入一致性。未对独立控制总额。— 表示缺字段或分母为零。"
+}

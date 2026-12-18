@@ -1,0 +1,1083 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-XMHSuzUhuXX6kfj4t+EuaL6ykchagClAvwNROOf1uR4='; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><title>Notion · AI 协作软件 · 团队付费专题</title><style>* {
+  box-sizing: border-box;
+}
+html {
+  scroll-padding-top: 20px;
+}
+body {
+  margin: 0;
+  background: #f2f3ef;
+  color: #223534;
+  --deep: #103b36;
+  --accent: #a3482d;
+  --line: #dbe2dc;
+  --soft: #eff5f0;
+  --gray: #536760;
+  --gold: #f1c696;
+  font:
+    16px/1.78 -apple-system,
+    BlinkMacSystemFont,
+    "PingFang SC",
+    "Microsoft YaHei",
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+body.synthetic,
+body.private {
+  --deep: #203755;
+  --line: #dddfe6;
+  --gray: #4d5f72;
+  --soft: #eff3f8;
+}
+a {
+  color: inherit;
+  text-underline-offset: 4px;
+}
+a:hover {
+  color: var(--accent);
+}
+:focus-visible {
+  outline: 3px solid #d88442;
+  outline-offset: 3px;
+}
+.book {
+  display: grid;
+  grid-template-columns: 225px minmax(0, 950px);
+  gap: 42px;
+  max-width: 1290px;
+  padding: 0 36px;
+  margin: auto;
+}
+aside {
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  overflow: auto;
+  padding-top: 44px;
+}
+main {
+  min-width: 0;
+  padding: 30px 0 20px;
+}
+.mast {
+  padding: 0 12px 24px;
+  border-bottom: 1px solid #c5d0c9;
+}
+.mast b {
+  display: block;
+  letter-spacing: -1.1px;
+  font: 750 24px/1.3 Arial;
+  color: var(--deep);
+}
+.mast span {
+  display: block;
+  font-size: 15px;
+  margin-top: 8px;
+  color: var(--gray);
+}
+nav {
+  margin-top: 20px;
+}
+nav a {
+  padding: 10px 12px;
+  margin: 3px 0;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 550;
+  border-left: 3px solid transparent;
+  color: #42534d;
+}
+nav a small {
+  font-size: 12px;
+  letter-spacing: 0.04em;
+}
+nav a[aria-current] {
+  background: white;
+  border-color: var(--accent);
+  color: var(--deep);
+  font-weight: 700;
+}
+.mobile {
+  display: none;
+}
+header {
+  background: var(--deep);
+  color: #fff;
+  padding: 32px 48px 38px;
+}
+.meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--gold);
+  font-size: 14px;
+  letter-spacing: 0.07em;
+  gap: 6px;
+}
+.meta time {
+  font-size: 13px;
+}
+h1,
+h2,
+h3 {
+  margin: 0;
+  line-height: 1.4;
+  letter-spacing: -0.015em;
+  text-wrap: pretty;
+}
+h1 {
+  margin: 23px 0 7px;
+  font-size: clamp(32px, 3.3vw, 47px);
+  line-height: 1.25;
+}
+h1 span {
+  margin-right: 0.38em;
+  display: inline-block;
+}
+.sub {
+  font-size: 17px;
+  margin: 0 0 22px;
+  color: #e4ede9;
+}
+.intro,
+.aim {
+  margin: 0;
+  max-width: 48em;
+  line-height: 1.75;
+  font-size: 16px;
+}
+.intro {
+  border-top: 1px solid #ffffff40;
+  padding-top: 18px;
+}
+.aim {
+  margin-top: 6px;
+  color: #f8dfc0;
+}
+header .cite {
+  color: #cde2d7;
+}
+.overview,
+section {
+  padding: 39px 48px 42px;
+  background: #fff;
+}
+section {
+  margin-top: 20px;
+}
+dl {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 0 0 32px;
+}
+dl div {
+  border-right: 1px solid var(--line);
+  padding: 0 20px;
+}
+dl div:first-child {
+  padding-left: 0;
+}
+dl div:last-child {
+  border: none;
+  padding-right: 0;
+}
+dt {
+  font-size: 13px;
+  color: var(--gray);
+}
+dd {
+  margin: 5px 0 0;
+  font-size: 18px;
+  font-weight: 650;
+  line-height: 1.5;
+  color: var(--deep);
+}
+h2 {
+  font-size: clamp(23px, 2.1vw, 29px);
+  color: var(--deep);
+  margin-bottom: 19px;
+}
+.overview h2 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+.point {
+  display: grid;
+  grid-template-columns: 142px 1fr;
+  gap: 12px;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+}
+.point a {
+  font-weight: bold;
+  text-decoration: none;
+  color: var(--deep);
+}
+.point a span {
+  color: var(--accent);
+  font-weight: 400;
+  font-size: 14px;
+}
+.point p {
+  margin: 0;
+}
+.point:last-child {
+  padding-bottom: 0;
+}
+.section-no {
+  font-weight: 650;
+  font-size: 14px;
+  color: var(--accent);
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+}
+h3 {
+  font-size: 18px;
+  margin: 26px 0 10px;
+}
+p {
+  margin: 13px 0;
+}
+.cite {
+  display: inline-block;
+  vertical-align: super;
+  font: 600 11px/1.2 Arial;
+  color: #58716a;
+  padding: 1px 3px;
+  text-decoration: none;
+}
+.cite:hover {
+  background: #ffdfc2;
+  color: #782a19;
+}
+.note {
+  background: var(--soft);
+  border-left: 3px solid var(--deep);
+  padding: 16px 22px;
+  display: grid;
+  grid-template-columns: 96px auto;
+  gap: 12px;
+  margin-top: 24px;
+}
+.note p {
+  margin: 0;
+}
+.note strong {
+  color: var(--deep);
+}
+table {
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.7;
+  width: 100%;
+  margin: 22px 0;
+}
+th,
+td {
+  text-align: left;
+  vertical-align: top;
+  padding: 13px 15px;
+  border-bottom: 1px solid var(--line);
+}
+thead th {
+  font-weight: 600;
+  font-size: 14px;
+  background: var(--deep);
+  color: white;
+}
+tbody th {
+  width: 23%;
+  font-weight: 650;
+  color: var(--deep);
+}
+tbody tr:nth-child(even) {
+  background: #f8f9f6;
+}
+td {
+  min-width: 110px;
+}
+table:has(th:nth-child(4)) td {
+  min-width: 0;
+}
+details {
+  margin-top: 20px;
+}
+summary {
+  font-size: 15px;
+  color: var(--deep);
+  cursor: pointer;
+  font-weight: 600;
+}
+summary:hover {
+  color: var(--accent);
+}
+ol {
+  list-style: none;
+  padding: 0;
+  margin: 18px 0;
+}
+li {
+  display: flex;
+  gap: 18px;
+  border-top: 1px solid var(--line);
+  padding: 17px 8px;
+  font-size: 14px;
+}
+li:target {
+  background: #fff1da;
+}
+li > b {
+  color: var(--accent);
+}
+li div > a {
+  font-weight: 650;
+}
+li small,
+.back a {
+  display: block;
+  font-size: 13px;
+  color: var(--gray);
+  margin: 4px 0;
+}
+.back {
+  display: flex;
+  gap: 0 15px;
+  flex-wrap: wrap;
+}
+.back a {
+  font-weight: 500;
+}
+footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 25px 0;
+  font-size: 14px;
+  color: var(--gray);
+}
+section > :last-child {
+  margin-bottom: 0;
+}
+@media (max-width: 1100px) {
+  .book {
+    grid-template-columns: 190px minmax(0, 1fr);
+    gap: 18px;
+    padding: 0 24px;
+  }
+  header,
+  .overview,
+  section {
+    padding: 30px;
+  }
+  dl div {
+    padding: 0 12px;
+  }
+  dd {
+    font-size: 16px;
+  }
+  .point {
+    grid-template-columns: 122px 1fr;
+  }
+  nav a {
+    gap: 9px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 940px) {
+  html {
+    scroll-padding-top: 66px;
+  }
+  .book {
+    display: block;
+    max-width: 830px;
+    padding: 0;
+  }
+  aside {
+    display: none;
+  }
+  .mobile {
+    position: sticky;
+    top: 0;
+    background: #f2f3ef;
+    z-index: 5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    padding: 0 5%;
+    font-size: 14px;
+  }
+  .mobile > a {
+    text-decoration: none;
+  }
+  .mobile span {
+    font-weight: bold;
+  }
+  .mobile details {
+    margin: 0;
+  }
+  .mobile nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    max-height: 78vh;
+    overflow: auto;
+    margin: 0;
+    padding: 8px 4% 16px;
+    background: #f2f3ef;
+    box-shadow: 0 6px 14px #1232;
+  }
+  .mobile nav a {
+    padding: 7px 14px;
+  }
+  main {
+    padding: 0 0 12px;
+  }
+  footer {
+    padding: 18px 5%;
+  }
+}
+@media (max-width: 640px) {
+  header,
+  section,
+  .overview {
+    padding: 24px 5.5%;
+  }
+  header {
+    padding-top: 19px;
+  }
+  .meta,
+  .meta time {
+    letter-spacing: 0;
+    font-size: 12px;
+  }
+  h1 {
+    font-size: clamp(27px, 7.4vw, 36px);
+    margin: 18px 0 8px;
+    line-height: 1.3;
+  }
+  h1 span {
+    display: block;
+    margin: 0 0 3px;
+  }
+  .sub {
+    font-size: 14px;
+    margin-bottom: 15px;
+  }
+  .intro,
+  .aim {
+    font-size: 15px;
+    line-height: 1.68;
+  }
+  .intro {
+    padding-top: 14px;
+  }
+  .aim {
+    margin-top: 10px;
+  }
+  dl {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 22px;
+  }
+  dl div {
+    padding: 0 0 0 14px;
+    border: none;
+  }
+  dl div:nth-child(even) {
+    border-left: 1px solid var(--line);
+  }
+  dl div:nth-child(odd) {
+    padding: 0;
+  }
+  dd {
+    font-size: 15px;
+    margin: 2px 0 0;
+  }
+  dt {
+    font-size: 12px;
+  }
+  section {
+    margin-top: 12px;
+  }
+  p {
+    font-size: 15px;
+  }
+  h2 {
+    font-size: 22px;
+    text-wrap: pretty;
+  }
+  .overview h2 {
+    font-size: 20px;
+  }
+  .point,
+  .note {
+    display: block;
+  }
+  .point p,
+  .note p {
+    margin: 5px 0 0;
+  }
+  .note {
+    padding: 13px 16px;
+  }
+  .section-no {
+    font-size: 13px;
+  }
+  table,
+  tbody,
+  tr,
+  td,
+  tbody th {
+    display: block;
+  }
+  thead {
+    position: absolute;
+    clip-path: inset(100%);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  tr {
+    border: 1px solid var(--line);
+    margin-bottom: 12px;
+  }
+  tbody th {
+    width: 100%;
+    background: var(--deep);
+    color: white;
+    padding: 9px 13px;
+  }
+  tbody th .cite {
+    color: white;
+  }
+  td {
+    padding: 9px 13px;
+    border: 0;
+  }
+  td:before {
+    content: attr(data-key);
+    display: block;
+    font-size: 12px;
+    color: var(--gray);
+    font-weight: 600;
+  }
+  td + td {
+    border-top: 1px solid var(--line);
+  }
+  li {
+    gap: 10px;
+    padding: 13px 2px;
+  }
+  footer {
+    font-size: 12px;
+  }
+}
+@media print {
+  body {
+    font-size: 11pt;
+    background: white;
+  }
+  .book {
+    display: block;
+    max-width: none;
+    padding: 0;
+  }
+  aside,
+  .mobile,
+  .back,
+  footer {
+    display: none;
+  }
+  main {
+    padding: 0;
+  }
+  header,
+  .overview,
+  section {
+    padding: 20px 8px;
+  }
+  header {
+    padding: 24px;
+  }
+  section {
+    border-top: 1px solid var(--line);
+    margin-top: 8px;
+  }
+  h1 {
+    font-size: 25pt;
+  }
+  h2 {
+    font-size: 17pt;
+  }
+  h2,
+  h3,
+  .section-no,
+  summary {
+    break-after: avoid;
+  }
+  li,
+  .point,
+  .note,
+  tr,
+  p {
+    break-inside: avoid;
+  }
+  * {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  li a[href^="https"]:after {
+    content: attr(href);
+    display: block;
+    font-size: 9pt;
+    font-weight: 400;
+  }
+}
+body {
+  background: #fafaf7;
+  --deep: #172b31;
+  --accent: #af3924;
+  --soft: #f2ede3;
+  --line: #d3d7d3;
+  --serif: Georgia, "Songti SC", "STSong", "Noto Serif CJK SC", serif;
+  color: #243135;
+}
+body.software {
+  --accent: #3549b7;
+  --soft: #edf0fc;
+}
+body.ledger {
+  --accent: #005d52;
+  --soft: #e4f3ed;
+}
+body.strategy {
+  --accent: #943048;
+  --soft: #f9e9ec;
+}
+.book {
+  max-width: 1330px;
+  grid-template-columns: 206px minmax(0, 980px);
+  gap: 55px;
+}
+main {
+  padding-top: 22px;
+}
+.mast {
+  padding: 0 8px 18px;
+}
+.mast b {
+  font: 700 24px var(--serif);
+  letter-spacing: -0.6px;
+}
+.mast span {
+  font-size: 13px;
+}
+.mast,
+nav a[aria-current] {
+  border-color: var(--accent);
+}
+nav a[aria-current] {
+  background: var(--soft);
+}
+header {
+  background: none;
+  color: var(--deep);
+  padding: 0 0 25px;
+  border-bottom: 2px solid var(--deep);
+}
+.meta {
+  padding: 10px 0 12px;
+  border-block: 1px solid var(--deep);
+  color: var(--gray);
+  font-size: 13px;
+  letter-spacing: 0.01em;
+}
+.meta b {
+  font: italic bold 25px Georgia;
+  letter-spacing: -1px;
+  color: var(--accent);
+}
+h1 {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  margin: 22px 0 5px;
+  flex-wrap: wrap;
+}
+h1 span {
+  font: 600 clamp(50px, 6.4vw, 91px)/1.12 var(--serif);
+  letter-spacing: -0.06em;
+  margin: 0;
+}
+h1 em {
+  font: 650 clamp(24px, 2.7vw, 40px)/1.3 var(--serif);
+}
+.sub {
+  color: var(--accent);
+  font-size: 15px;
+  margin: 10px 0 20px;
+  font-weight: 600;
+}
+.intro {
+  padding: 0;
+  border: none;
+  max-width: 46em;
+}
+.aim {
+  font: 650 22px/1.5 var(--serif);
+  color: var(--deep);
+  margin-top: 12px;
+  max-width: 38em;
+}
+header .cite,
+.cite {
+  color: var(--accent);
+}
+.overview,
+section {
+  padding: 25px 0;
+  background: none;
+}
+dl {
+  margin-bottom: 25px;
+  padding-bottom: 23px;
+  border-bottom: 1px solid var(--line);
+}
+dd {
+  font: 600 23px/1.35 var(--serif);
+}
+.overview h2,
+h2 {
+  font-family: var(--serif);
+  font-weight: 700;
+}
+.overview h2 {
+  font-size: 26px;
+}
+.point {
+  padding: 12px 0;
+  grid-template-columns: 160px 1fr;
+}
+.point a {
+  font-size: 15px;
+  color: var(--accent);
+}
+section {
+  border-top: 1px solid var(--deep);
+  margin-top: 12px;
+  padding: 37px 0;
+}
+section > p {
+  max-width: 49em;
+}
+.section-no {
+  font-size: 15px;
+  color: var(--accent);
+}
+thead th {
+  color: var(--deep);
+  background: var(--soft);
+}
+tbody tr:nth-child(even) {
+  background: transparent;
+}
+.finding,
+figure {
+  margin: 23px 0;
+  padding: 18px 22px;
+  background: var(--soft);
+}
+.finding {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  border-left: 3px solid var(--accent);
+}
+.finding b {
+  flex: none;
+  color: var(--accent);
+  font-size: 14px;
+}
+.finding p {
+  margin: 0;
+}
+.level0 {
+  border-color: #176052;
+  background: #e8f2ed;
+}
+.level0 b {
+  color: #155448;
+}
+.level2 {
+  background: #f3eee4;
+  border-color: #8e561c;
+}
+.level2 b {
+  color: #804109;
+}
+.history {
+  margin: 24px 0 26px 6px;
+}
+.history li {
+  border: none;
+  position: relative;
+  padding: 0 0 21px 24px;
+  border-left: 1px solid var(--accent);
+  font-size: 16px;
+}
+.history li:before {
+  position: absolute;
+  content: "";
+  left: -5px;
+  top: 9px;
+  border-radius: 50%;
+  width: 9px;
+  height: 9px;
+  background: var(--accent);
+}
+.history li b {
+  min-width: 108px;
+}
+.history li:last-child {
+  padding-bottom: 0;
+}
+figure h3 {
+  margin: 0 0 18px;
+  font-family: var(--serif);
+  font-size: 22px;
+}
+figcaption {
+  font-size: 13px;
+  color: #425352;
+  line-height: 1.65;
+}
+.track {
+  position: relative;
+  background: #182b3114;
+  height: 11px;
+}
+.track i {
+  display: block;
+  background: var(--accent);
+  height: 100%;
+}
+.track em {
+  position: absolute;
+  top: -5px;
+  height: 21px;
+  outline: 1px solid #ca2424;
+}
+.bar,
+.inventory {
+  display: grid;
+  grid-template-columns: 36% 1fr 105px;
+  align-items: center;
+  gap: 14px;
+  font-size: 14px;
+  margin: 16px 0;
+}
+.inventory {
+  grid-template-columns: 145px 1fr 290px;
+}
+.bar b {
+  text-align: right;
+}
+.inventory span {
+  font-size: 13px;
+}
+.note {
+  background: var(--soft);
+}
+footer {
+  border-top: 2px solid var(--deep);
+}
+@media (max-width: 1100px) {
+  .book {
+    gap: 26px;
+    grid-template-columns: 182px minmax(0, 1fr);
+  }
+  dd {
+    font-size: 18px;
+  }
+  .inventory {
+    grid-template-columns: 130px 1fr;
+  }
+  .inventory span {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 940px) {
+  main {
+    padding: 0 5%;
+  }
+  .mobile {
+    background: #fafaf7;
+  }
+  .point {
+    grid-template-columns: 130px 1fr;
+  }
+}
+@media (max-width: 640px) {
+  h1 {
+    display: block;
+    margin: 20px 0 12px;
+  }
+  h1 span {
+    display: block;
+    font-size: 50px;
+  }
+  h1 em {
+    font-size: 26px;
+  }
+  .meta b {
+    font-size: 18px;
+  }
+  .meta span {
+    font-size: 11px;
+    letter-spacing: 0;
+  }
+  .meta time {
+    font-size: 10px;
+    white-space: nowrap;
+  }
+  .sub {
+    font-size: 13px;
+    margin-bottom: 14px;
+  }
+  .aim {
+    font-size: 19px;
+  }
+  .overview {
+    padding-top: 16px;
+  }
+  .overview h2 {
+    font-size: 22px;
+  }
+  dd {
+    font-size: 16px;
+  }
+  .history li,
+  .finding {
+    display: block;
+  }
+  .history li {
+    font-size: 15px;
+  }
+  .finding p {
+    margin-top: 7px;
+  }
+  section {
+    padding: 23px 0;
+  }
+  figure {
+    padding: 16px;
+  }
+  .bar {
+    grid-template-columns: 1fr 92px;
+    gap: 4px;
+  }
+  .bar span {
+    grid-column: 1/-1;
+  }
+  .inventory {
+    gap: 6px;
+    display: block;
+  }
+  .inventory .track {
+    margin: 12px 0 6px;
+  }
+  .point {
+    display: block;
+  }
+  tbody th {
+    background: var(--deep);
+  }
+  .mobile nav {
+    background: #fafaf7;
+  }
+  footer {
+    padding-inline: 0;
+  }
+}
+@media print {
+  .book {
+    display: block;
+  }
+  figure,
+  .finding {
+    break-inside: avoid;
+  }
+  header {
+    padding-top: 0;
+  }
+  h1 span {
+    font-size: 45pt;
+  }
+  section {
+    padding: 18px 0;
+  }
+}
+</style></head>
+<body class="public software"><div class="book"><aside><div class="mast"><b>Notion</b><span>本期目录</span></div><nav aria-label="报告目录"><a href="#top"><small>00</small>报告概览</a><a href="#s1"><small>01</small>公司与产品</a><a href="#s2"><small>02</small>增长路径</a><a href="#s3"><small>03</small>价格与套餐</a><a href="#s4"><small>04</small>客户与 AI</a><a href="#s5"><small>05</small>竞争格局</a><a href="#s6"><small>06</small>综合判断</a><a href="#sources"><small>＋</small>资料来源</a></nav></aside>
+<div class="mobile"><details id="menu"><summary>目录</summary><nav aria-label="移动目录"><a href="#top"><small>00</small>报告概览</a><a href="#s1"><small>01</small>公司与产品</a><a href="#s2"><small>02</small>增长路径</a><a href="#s3"><small>03</small>价格与套餐</a><a href="#s4"><small>04</small>客户与 AI</a><a href="#s5"><small>05</small>竞争格局</a><a href="#s6"><small>06</small>综合判断</a><a href="#sources"><small>＋</small>资料来源</a></nav></details><span>Notion</span><a href="#top">回页首 ↑</a></div>
+<main><header id="top"><div class="meta"><b>GTM Lens</b><span>公开资料调查</span><time>2026-12-18</time></div><h1><span>Notion</span><em>团队付费专题</em></h1><p class="sub">AI 协作软件　/　全球产品与美元定价</p><p class="intro">Notion 把文档、项目、会议记录和 AI 助手放在同一个工作空间。个人可以从一页笔记开始，团队可以用它维护共同的知识库。<a class="cite" aria-label="查看来源 3" href="#ref-3" title="产品首页">3</a></p><p class="aim">一个人免费用的笔记工具，如何变成一家公司愿意持续付费的工作空间？</p></header>
+<div class="overview"><dl><div><dt>项目起步</dt><dd>2013 年<a class="cite" aria-label="查看来源 1" href="#ref-1" title="创始人回顾">1</a></dd></div><div><dt>免费版</dt><dd>$0<a class="cite" aria-label="查看来源 9" href="#ref-9" title="定价页">9</a></dd></div><div><dt>Plus 年付折月</dt><dd>$10 / 席<a class="cite" aria-label="查看来源 9" href="#ref-9" title="定价页">9</a></dd></div><div><dt>Business 年付折月</dt><dd>$20 / 席<a class="cite" aria-label="查看来源 9" href="#ref-9" title="定价页">9</a></dd></div></dl><h2>核心发现</h2><div class="point"><a href="#s2">获客入口 <span>↗</span></a><p>用户可以直接复制一份模板，再邀请同事一起编辑。最值得观察的是第二个人有没有真正参与。</p></div><div class="point"><a href="#s3">付费理由 <span>↗</span></a><p>共享页面不等于新增付费席位。团队升级的具体理由包括持续协作、细分权限和跨工具搜索。</p></div><div class="point"><a href="#s4">AI 的价值 <span>↗</span></a><p>团队积累的文档能给 AI 提供工作背景。购买决策还取决于内容是否及时、权限是否准确、使用成本是否可控。</p></div></div><section id="s1"><div class="section-no">01　公司与产品</div><h2>从编辑页面到组织知识</h2><p>Notion 总部位于旧金山。创始人 Ivan Zhao 回顾了产品从起步到获得用户的历程。<a class="cite" aria-label="查看来源 2" href="#ref-2" title="公司介绍">2</a><a class="cite" aria-label="查看来源 1" href="#ref-1" title="创始人回顾">1</a></p><ol class="history"><li><b>2013</b><div>团队开始开发产品。<a class="cite" aria-label="查看来源 1" href="#ref-1" title="创始人回顾">1</a></div></li><li><b>2018</b><div>Notion 2.0 在 Product Hunt 发布，创始人称此时开始看到产品获得认可。<a class="cite" aria-label="查看来源 1" href="#ref-1" title="创始人回顾">1</a></div></li><li><b>2024</b><div>9 月的创始人文章称，前一个月用户数突破一亿。这个数字不代表月活或付费人数。<a class="cite" aria-label="查看来源 1" href="#ref-1" title="创始人回顾">1</a></div></li><li><b>当前产品</b><div>官网把团队知识与 AI 助手的协作放在首屏，覆盖会议、文档、项目和外部工具。<a class="cite" aria-label="查看来源 3" href="#ref-3" title="产品首页">3</a></div></li></ol></section><section id="s2"><div class="section-no">02　增长路径</div><h2>个人使用怎样变成团队协作？</h2><div class="finding level1"><b>分析推断</b><p>下面是根据产品入口还原的增长路径。真实用户可能跳过步骤，也可能长期免费使用。</p></div><table><thead><tr><th scope="col">阶段</th><th scope="col">用户动作与产品机制</th><th scope="col">建议观测的指标</th></tr></thead><tbody><tr><th scope="row">首次体验</th><td data-key="用户动作与产品机制">复制项目、会议或个人计划模板，减少从空白页开始的时间。<a class="cite" aria-label="查看来源 4" href="#ref-4" title="模板市场">4</a></td><td data-key="建议观测的指标">首次编辑模板的人数 / 复制模板的人数。</td></tr><tr><th scope="row">协作激活</th><td data-key="用户动作与产品机制">把页面分享给同事。访客可以在指定页面协作。<a class="cite" aria-label="查看来源 6" href="#ref-6" title="成员和访客">6</a></td><td data-key="建议观测的指标">七天内有第二人编辑的空间 / 发出邀请的空间。</td></tr><tr><th scope="row">组织使用</th><td data-key="用户动作与产品机制">更多人持续编辑，团队开始需要更大空间和权限管理。<a class="cite" aria-label="查看来源 8" href="#ref-8" title="内容块限制">8</a><a class="cite" aria-label="查看来源 9" href="#ref-9" title="定价页">9</a></td><td data-key="建议观测的指标">四周后仍有两人编辑的空间 / 已激活空间。</td></tr><tr><th scope="row">付费扩展</th><td data-key="用户动作与产品机制">管理员购买或复用席位。<a class="cite" aria-label="查看来源 7" href="#ref-7" title="计费说明">7</a></td><td data-key="建议观测的指标">新增付费空间 / 同期符合升级条件的免费空间。</td></tr></tbody></table><p>模板也形成供给渠道。通过 Notion 直接成交的模板，平台收取交易额的 8% 加每笔 0.40 美元。外部交易不套用这一费率。<a class="cite" aria-label="查看来源 5" href="#ref-5" title="模板销售规则">5</a></p></section><section id="s3"><div class="section-no">03　价格与套餐</div><h2>从免费试用到团队年费</h2><figure><h3>年付折合每席每月 · 美元</h3><div class="bar"><span>Free</span><div class="track"><i style="width:0.00%"></i></div><b>$0.00<a class="cite" aria-label="查看来源 9" href="#ref-9" title="定价页">9</a></b></div><div class="bar"><span>Plus</span><div class="track"><i style="width:50.00%"></i></div><b>$10.00<a class="cite" aria-label="查看来源 9" href="#ref-9" title="定价页">9</a></b></div><div class="bar"><span>Business</span><div class="track"><i style="width:100.00%"></i></div><b>$20.00<a class="cite" aria-label="查看来源 9" href="#ref-9" title="定价页">9</a></b></div><figcaption>Enterprise 需要询价。以上是年付折算的月价，不能当作逐月付款报价。</figcaption></figure><p>Plus 面向小团队，提供协作和图表等能力。Business 增加企业搜索、数据库细粒度权限、单点登录和更多 AI 能力。Free 和 Plus 的 AI 体验有试用限制。<a class="cite" aria-label="查看来源 9" href="#ref-9" title="定价页">9</a><a class="cite" aria-label="查看来源 10" href="#ref-10" title="AI 使用说明">10</a></p><div class="finding level0"><b>公开事实</b><p>付费成员占用席位。移除成员后，在当前计费期内可以把原席位重新分配。邀请一位外部访客不等于购买一个新席位。<a class="cite" aria-label="查看来源 7" href="#ref-7" title="计费说明">7</a><a class="cite" aria-label="查看来源 6" href="#ref-6" title="成员和访客">6</a></p></div><p>举例，十个付费席位使用一年，Plus 基础订阅为 1,200 美元，Business 为 2,400 美元。额外 AI 用量另看积分，月度积分每 1,000 点 10 美元。<a class="cite" aria-label="查看来源 9" href="#ref-9" title="定价页">9</a><a class="cite" aria-label="查看来源 11" href="#ref-11" title="AI 积分">11</a></p></section><section id="s4"><div class="section-no">04　客户与 AI</div><h2>团队为什么愿意把资料集中起来？</h2><p>Figma 的人事团队使用内部知识库 Figmanual 存放政策和入职资料。用户可以反复查阅一份由团队维护的答案。<a class="cite" aria-label="查看来源 12" href="#ref-12" title="客户案例 · Figma">12</a></p><p>Ramp 的案例展示了下一步。该团队把工作资料集中后，用自定义智能体处理重复任务。客户故事可以说明用法，无法证明其他组织也能节约同样多的费用。<a class="cite" aria-label="查看来源 13" href="#ref-13" title="客户案例 · Ramp">13</a></p><div class="finding level1"><b>分析推断</b><p>文档越齐全，助手越容易找到上下文。但过期政策、访问边界和重复文档也会影响答案质量。试点应同时记录答对率、越权事件和每次解决问题的成本。</p></div></section><section id="s5"><div class="section-no">05　竞争格局</div><h2>客户可能选择什么替代方案？</h2><table><thead><tr><th scope="col">替代方案</th><th scope="col">购买理由</th><th scope="col">对 Notion 的压力</th></tr></thead><tbody><tr><th scope="row">Confluence</th><td data-key="购买理由">免费计划支持最多 10 人，适合先建团队知识库。<a class="cite" aria-label="查看来源 14" href="#ref-14" title="Atlassian · Confluence 定价">14</a></td><td data-key="对 Notion 的压力">小团队仅需共享文档时，可以不急于付费。</td></tr><tr><th scope="row">ClickUp</th><td data-key="购买理由">强调任务和自动化。Core 页面展示年付每人每月 $9，另列常规价 $12。<a class="cite" aria-label="查看来源 15" href="#ref-15" title="ClickUp · 价格">15</a></td><td data-key="对 Notion 的压力">采购从任务排期开始时，工作流深度可能比页面自由度更重要。</td></tr><tr><th scope="row">沿用现有工具</th><td data-key="购买理由">继续使用已有文档与项目系统。</td><td data-key="对 Notion 的压力">迁移、重新配置权限和培训的成本会抵消新功能带来的便利。</td></tr></tbody></table></section><section id="s6"><div class="section-no">06　综合判断</div><h2>增长假设需要在哪一步验证？</h2><div class="finding level1"><b>分析推断</b><p>模板能帮助个人开始，团队共同维护的内容决定了后续搜索和 AI 的使用价值。最有信息量的一步，是看邀请后有没有出现持续的第二人编辑。</p></div><div class="finding level2"><b>待补数据</b><p>还需要按空间去重的激活、续费和席位变化记录，以及 AI 消耗成本。没有这些数据，不能判断模板带来多少增量订阅，或 AI 功能改善了多少毛利。</p></div></section>
+<section id="sources"><div class="section-no">附录</div><h2>资料来源</h2><p>2026 年 12 月 18 日核对英文官网和帮助文档。价格以美元计，按标注周期比较。客户案例由供应商发布，不能推算全体用户的转化和留存。</p><details id="list"><summary>查看全部 15 条来源</summary><ol><li id="ref-1"><b>01</b><div><a href="https://www.notion.com/blog/100-million-of-you" target="_blank" rel="noopener noreferrer">创始人回顾 ↗</a><small>全球英文站 · 无金额 · 2024-09-03 · 查阅 2026-12-18</small>2013 年起步，2018 年发布 2.0，2024 年披露用户数。<div class="back"><a href="#top">返回报告概览</a> <a href="#s1">返回公司与产品</a></div></div></li><li id="ref-2"><b>02</b><div><a href="https://www.notion.com/about" target="_blank" rel="noopener noreferrer">公司介绍 ↗</a><small>全球英文站 · 无金额 · 动态页面 · 查阅 2026-12-18</small>旧金山与全球团队。<div class="back"><a href="#s1">返回公司与产品</a></div></div></li><li id="ref-3"><b>03</b><div><a href="https://www.notion.com/" target="_blank" rel="noopener noreferrer">产品首页 ↗</a><small>全球英文站 · 无金额 · 动态页面 · 查阅 2026-12-18</small>文档、项目、会议和 AI 助手。<div class="back"><a href="#top">返回报告概览</a> <a href="#s1">返回公司与产品</a></div></div></li><li id="ref-4"><b>04</b><div><a href="https://www.notion.com/templates" target="_blank" rel="noopener noreferrer">模板市场 ↗</a><small>全球英文站 · 无金额 · 动态页面 · 查阅 2026-12-18</small>模板库提供具体任务的起点。<div class="back"><a href="#s2">返回增长路径</a></div></div></li><li id="ref-5"><b>05</b><div><a href="https://www.notion.com/help/selling-on-marketplace" target="_blank" rel="noopener noreferrer">模板销售规则 ↗</a><small>全球英文站 · USD · 动态页面 · 查阅 2026-12-18</small>仅限通过 Notion 成交的模板。<div class="back"><a href="#s2">返回增长路径</a></div></div></li><li id="ref-6"><b>06</b><div><a href="https://www.notion.com/help/add-members-admins-guests-and-groups" target="_blank" rel="noopener noreferrer">成员和访客 ↗</a><small>全球英文站 · 无金额 · 动态页面 · 查阅 2026-12-18</small>访客权限限于指定页面，付费成员按席位计费。<div class="back"><a href="#s2">返回增长路径</a> <a href="#s3">返回价格与套餐</a></div></div></li><li id="ref-7"><b>07</b><div><a href="https://www.notion.com/help/billing" target="_blank" rel="noopener noreferrer">计费说明 ↗</a><small>全球英文站 · 无金额 · 动态页面 · 查阅 2026-12-18</small>已付席位可在周期内复用。<div class="back"><a href="#s2">返回增长路径</a> <a href="#s3">返回价格与套餐</a></div></div></li><li id="ref-8"><b>08</b><div><a href="https://www.notion.com/help/understanding-block-usage" target="_blank" rel="noopener noreferrer">内容块限制 ↗</a><small>全球英文站 · 无金额 · 动态页面 · 查阅 2026-12-18</small>免费空间与付费空间的内容限制。<div class="back"><a href="#s2">返回增长路径</a></div></div></li><li id="ref-9"><b>09</b><div><a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer">定价页 ↗</a><small>全球英文站 · USD · 动态页面 · 查阅 2026-12-18</small>页面选中 Pay yearly，价格是年付折合月价。<div class="back"><a href="#top">返回报告概览</a> <a href="#s2">返回增长路径</a> <a href="#s3">返回价格与套餐</a></div></div></li><li id="ref-10"><b>10</b><div><a href="https://www.notion.com/help/notion-ai-faqs" target="_blank" rel="noopener noreferrer">AI 使用说明 ↗</a><small>全球英文站 · 无金额 · 动态页面 · 查阅 2026-12-18</small>套餐可用范围、模型与用量限制。<div class="back"><a href="#s3">返回价格与套餐</a></div></div></li><li id="ref-11"><b>11</b><div><a href="https://www.notion.com/help/what-are-notion-credits" target="_blank" rel="noopener noreferrer">AI 积分 ↗</a><small>全球英文站 · USD · 动态页面 · 查阅 2026-12-18</small>月度积分与年度积分分别定价。<div class="back"><a href="#s3">返回价格与套餐</a></div></div></li><li id="ref-12"><b>12</b><div><a href="https://www.notion.com/customers/figma" target="_blank" rel="noopener noreferrer">客户案例 · Figma ↗</a><small>全球英文站 · 无金额 · 动态页面 · 查阅 2026-12-18</small>团队知识库案例，品牌方发布。<div class="back"><a href="#s4">返回客户与 AI</a></div></div></li><li id="ref-13"><b>13</b><div><a href="https://www.notion.com/customers/ramp" target="_blank" rel="noopener noreferrer">客户案例 · Ramp ↗</a><small>全球英文站 · 无金额 · 动态页面 · 查阅 2026-12-18</small>企业自动化案例，品牌方发布。<div class="back"><a href="#s4">返回客户与 AI</a></div></div></li><li id="ref-14"><b>14</b><div><a href="https://www.atlassian.com/software/confluence/pricing" target="_blank" rel="noopener noreferrer">Atlassian · Confluence 定价 ↗</a><small>全球英文站 · 无金额 · 动态页面 · 查阅 2026-12-18</small>免费方案人数。<div class="back"><a href="#s5">返回竞争格局</a></div></div></li><li id="ref-15"><b>15</b><div><a href="https://clickup.com/pricing" target="_blank" rel="noopener noreferrer">ClickUp · 价格 ↗</a><small>全球英文站 · USD · 动态页面 · 查阅 2026-12-18</small>区分年付展示价与常规价。<div class="back"><a href="#s5">返回竞争格局</a></div></div></li></ol></details></section>
+<footer>GTM Lens　·　公开资料调查<a href="#top">回页首 ↑</a></footer></main></div><script>(() => {
+  const menu = document.querySelector("#menu");
+  const list = document.querySelector("#list");
+  const links = Array.from(document.querySelectorAll("nav a"));
+  const chapters = Array.from(document.querySelectorAll("header, section"));
+  function highlight() {
+    let id = "top";
+    for (const chapter of chapters)
+      if (chapter.getBoundingClientRect().top <= 125) id = chapter.id;
+    if (
+      window.scrollY + innerHeight >=
+      document.documentElement.scrollHeight - 3
+    )
+      id = "sources";
+    for (const a of links) {
+      if (a.hash === "#" + id) a.setAttribute("aria-current", "location");
+      else a.removeAttribute("aria-current");
+    }
+  }
+  function reveal() {
+    const dest = document.getElementById(location.hash.slice(1));
+    if (dest && dest.closest("#list")) {
+      list.open = true;
+      dest.scrollIntoView({ block: "center" });
+    }
+    highlight();
+  }
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest("a");
+    if (!menu.contains(e.target) || a) menu.open = false;
+    if (a && a.hash.startsWith("#ref-")) list.open = true;
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") menu.open = false;
+  });
+  window.addEventListener("hashchange", reveal);
+  window.addEventListener("scroll", highlight, { passive: true });
+  window.addEventListener("resize", highlight);
+  const opened = [];
+  window.addEventListener("beforeprint", () => {
+    for (const el of document.querySelectorAll("main details:not([open])")) {
+      opened.push(el);
+      el.open = true;
+    }
+  });
+  window.addEventListener("afterprint", () => {
+    for (const el of opened.splice(0)) el.open = false;
+  });
+  reveal();
+})();
+</script></body></html>

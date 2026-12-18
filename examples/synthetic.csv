@@ -1,0 +1,4 @@
+sku,market,channel,currency,start,end,shipped,returned,net_sales,goods_cost,variable_cost,available,stock_date,lead_days
+单层盒,UK,直营,GBP,2026-10-01,2026-10-28,280,28,5040,2870,1400,240,2026-10-28,14
+分格盒,UK,直营,GBP,2026-10-01,2026-10-28,196,7,4914,2268,882,56,2026-10-28,18
+双层盒,UK,直营,GBP,2026-10-01,2026-10-28,140,7,4256,1995,770,200,2026-10-28,14
