@@ -1,0 +1,81 @@
+.matrix {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  margin: 20px 0;
+}
+.matrix > div {
+  background: #fafaf7;
+  padding: 19px;
+  break-inside: avoid;
+}
+.matrix b,
+.map b {
+  color: var(--accent);
+  font-size: 15px;
+}
+.matrix p {
+  margin: 5px 0 0;
+  font-size: 15px;
+}
+.swot {
+  grid-template-columns: 1fr 1fr;
+}
+.swot > div {
+  background: #eaf2ec;
+}
+.swot > div:nth-child(2) {
+  background: #f8eae5;
+}
+.swot > div:nth-child(3) {
+  background: #eaf0f5;
+}
+.swot > div:nth-child(4) {
+  background: #eeefed;
+}
+.swot b {
+  color: var(--deep);
+}
+.group {
+  margin: 15px 0;
+  display: grid;
+  grid-template-columns: 100px minmax(0, 1fr);
+  align-items: center;
+}
+.group div {
+  grid-column: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  font-size: 14px;
+}
+.group circle {
+  fill: var(--deep);
+}
+.group text {
+  fill: white;
+  font: bold 12px Arial;
+}
+@media (max-width: 720px) {
+  .matrix {
+    grid-template-columns: 1fr;
+  }
+  .matrix > div {
+    padding: 12px 14px;
+  }
+  .matrix p {
+    margin: 0;
+  }
+  .group {
+    display: block;
+  }
+  .group div {
+    display: grid;
+    gap: 1px;
+  }
+  .group svg {
+    display: block;
+  }
+}
