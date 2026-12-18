@@ -1,0 +1,4 @@
+interface:
+  display_name: "GTM Lens · 品牌商业分析与市场策略"
+  short_description: "输入品牌名，读懂它的市场、客户、竞争和增长。按需加做经营诊断与市场策略。"
+  default_prompt: "用 $gtm-lens 全面分析这个品牌。先解释它是谁、靠什么做生意，再从市场、产品、买家、竞争和增长证据得出商业判断，交付离线中文报告。"
